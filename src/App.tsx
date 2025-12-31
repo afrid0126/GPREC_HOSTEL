@@ -15,6 +15,14 @@ import Profile from "./pages/Profile";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import AdminDashboard from "./pages/admin/AdminDashboard";
+import AdminRooms from "./pages/admin/AdminRooms";
+import AdminStudents from "./pages/admin/AdminStudents";
+import AdminAllocations from "./pages/admin/AdminAllocations";
+import AdminFees from "./pages/admin/AdminFees";
+import AdminComplaints from "./pages/admin/AdminComplaints";
+import AdminAnnouncements from "./pages/admin/AdminAnnouncements";
+import AdminSettings from "./pages/admin/AdminSettings";
 
 const queryClient = new QueryClient();
 
@@ -40,6 +48,15 @@ const App = () => (
             <Route path="/profile" element={<Profile />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            {/* Admin Routes */}
+            <Route path="/admin" element={<AdminDashboard />} />
+            <Route path="/admin/students" element={<AdminStudents />} />
+            <Route path="/admin/rooms" element={<AdminRooms />} />
+            <Route path="/admin/allocations" element={<AdminAllocations />} />
+            <Route path="/admin/fees" element={<AdminFees />} />
+            <Route path="/admin/complaints" element={<AdminComplaints />} />
+            <Route path="/admin/announcements" element={<AdminAnnouncements />} />
+            <Route path="/admin/settings" element={<AdminSettings />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
