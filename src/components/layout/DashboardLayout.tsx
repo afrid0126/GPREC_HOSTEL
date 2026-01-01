@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "@/lib/auth";
 import { Button } from "@/components/ui/button";
 import {
+  BarChart3,
   Building2,
   ClipboardList,
   CreditCard,
@@ -41,6 +42,7 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
 
   const adminLinks = [
     { href: "/admin", label: "Dashboard", icon: Home },
+    { href: "/admin/reports", label: "Reports", icon: BarChart3 },
     { href: "/admin/students", label: "Students", icon: Users },
     { href: "/admin/rooms", label: "Rooms", icon: BedDouble },
     { href: "/admin/allocations", label: "Allocations", icon: ClipboardList },
