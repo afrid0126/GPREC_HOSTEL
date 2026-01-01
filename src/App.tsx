@@ -23,6 +23,7 @@ import AdminFees from "./pages/admin/AdminFees";
 import AdminComplaints from "./pages/admin/AdminComplaints";
 import AdminAnnouncements from "./pages/admin/AdminAnnouncements";
 import AdminSettings from "./pages/admin/AdminSettings";
+import AdminReports from "./pages/admin/AdminReports";
 
 const queryClient = new QueryClient();
 
@@ -50,6 +51,7 @@ const App = () => (
             <Route path="/contact" element={<Contact />} />
             {/* Admin Routes */}
             <Route path="/admin" element={<AdminDashboard />} />
+            <Route path="/admin/reports" element={<AdminReports />} />
             <Route path="/admin/students" element={<AdminStudents />} />
             <Route path="/admin/rooms" element={<AdminRooms />} />
             <Route path="/admin/allocations" element={<AdminAllocations />} />
